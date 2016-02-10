@@ -27,4 +27,4 @@ Edimax IC-3100W
 (set under Network|LoginFree menu)
 
 Shield (Rosewell?) SmartCam HD & Pan  
-rtsp://admin:123456@cayenne.linux.bogus/
+`rtsp://admin:123456@cayenne.linux.bogus/`
