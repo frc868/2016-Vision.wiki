@@ -20,4 +20,8 @@ This filter blocks out pixels that are of incorrect color. This is by far the mo
 
 ## Gray Scale and Black & White
 
+This filter converts the HSV color space to a gray scale color space, then filters out objects too dark or too light when converting to black & white. 
+
 ## Dilate and Erode
+
+These filters take groups of pixels and either add or subtract pixel borders around them. Usually, we erode first (which removes pixels) to filter out objects that are very small, then we dilate to help smooth out the remaining on-screen objects.
