@@ -11,4 +11,4 @@ Usage often consists of four steps:
 3. Polygon Processing - Removing polygons that are obviously too small/large etc then finding the 'best' polygon (the likely target)
 4. Target Analysis    - Using information about the target (size, location on screen) to get information about the target (such as distance) then printing to the console, screen, or network tables (for use by a roboRIO)
 
-[ip]: ../Image-Processing "Image Processing"
+[ip]: ./Image-Processing "Image Processing"
