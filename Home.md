@@ -1,13 +1,13 @@
 ## Table of Contents
 
-[About](https://github.com/frc868/2016-Vision/wiki/About)
+[About](./About)
 
-[Library Setup](https://github.com/frc868/2016-Vision/wiki/Library-Setup)
+[Library Setup](./Library-Setup)
 
-[Camera Setup](https://github.com/frc868/2016-Vision/wiki/Camera-Setup)
+[Camera Setup](./Camera-Setup)
 
-[Image Processing](https://github.com/frc868/2016-Vision/wiki/Image-Processing)
+[Image Processing](./Image-Processing)
 
-[Image Viewing](https://github.com/frc868/2016-Vision/wiki/Image-Viewing-Utilities)
+[Image Viewing](./Image-Viewing-Utilities)
 
 [References](./References)
